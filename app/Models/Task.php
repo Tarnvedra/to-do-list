@@ -9,10 +9,10 @@ class Task extends Model
 {
     use SoftDeletes;
 
+
+
+
     protected $table = 'tasks';
 
-    protected $fillable =
-        [
-            'title, completed'
-        ];
+    protected $fillable = [ 'title', 'completed'];
 }

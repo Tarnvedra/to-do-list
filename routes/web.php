@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TasksController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -14,5 +15,10 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('tasks');
+    return view('layouts.layout');
 });
+
+Route::get('/tasks', [TasksController::class, 'index'])->name('tasks.index');
+Route::post('/task/create', [TasksController::class, 'store'])->name('tasks.create');
+Route::patch('/task/{task}/update', [TasksController::class, 'markAsCompleted'])->name('tasks.update');
+Route::delete('/task/{task}/delete', [TasksController::class, 'destroy'])->name('tasks.delete');
