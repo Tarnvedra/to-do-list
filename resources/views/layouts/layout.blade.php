@@ -9,8 +9,21 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
+    @vite(['resources/css/ap.css', 'resources/js/app.js'])
 </head>
 <body>
-
+<div class="container">
+    <div class="navbar">
+        <img src="{{ asset('assets/logo.png') }}" alt="MLP Logo">
+    </div>
+</div>
+@yield('content')
+<footer>
+    <div class="container">
+    <p class="text-center">
+        Copyright &#xa0; 2025 All Rights Reserved
+    </p>
+    </div>
+</footer>
 </body>
 </html>
