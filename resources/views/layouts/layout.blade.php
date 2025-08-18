@@ -12,16 +12,20 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body>
-    <div class="container">
-        <div class="navbar">
+<body class="d-flex flex-column min-vh-100">
+<div class="container">
+    <div class="navbar">
         <img src="{{ asset('assets/logo.png') }}" alt="MLP Logo">
-        </div>
     </div>
-@yield('content')
-<footer>
+</div>
+
+<main class="flex-grow-1">
+    @yield('content')
+</main>
+
+<footer class="bg-light py-3 mt-auto">
     <div class="container">
-        <p class="text-center">
+        <p class="text-center mb-0">
             Copyright &#xa0; 2025 All Rights Reserved
         </p>
     </div>
