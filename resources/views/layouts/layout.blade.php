@@ -26,7 +26,7 @@
 <footer class="bg-light py-3 mt-auto">
     <div class="container">
         <p class="text-center mb-0">
-            Copyright &#xa0; 2025 All Rights Reserved
+            Copyright &copy; 2025 All Rights Reserved
         </p>
     </div>
 </footer>
